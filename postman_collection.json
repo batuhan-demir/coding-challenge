@@ -1,0 +1,185 @@
+{
+  "info": {
+    "_postman_id": "c218a593-9638-4ecd-bc9a-3deb8f7ba58e",
+    "name": "Coding Challenge",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "16291255",
+    "_collection_link": "https://go.postman.co/collection/16291255-c218a593-9638-4ecd-bc9a-3deb8f7ba58e?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "/activities",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/activities?status=completed&sort=1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "activities"
+          ],
+          "query": [
+            {
+              "key": "status",
+              "value": "completed"
+            },
+            {
+              "key": "sort",
+              "value": "1"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "/activities/:id",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/activities/:id",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "activities",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": "8c9f041ca324e09f",
+              "description": "id of the activity"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "/activities",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"type\": \"call\",\n    \"status\": \"completed\",\n    \"customerId\": \"12345\",\n    \"notes\": \"test01\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/activities",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "activities"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "/customers/:customerId/activities",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/customers/:customerId/activities",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "customers",
+            ":customerId",
+            "activities"
+          ],
+          "variable": [
+            {
+              "key": "customerId",
+              "value": "12345",
+              "description": "id of the customer"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "/activity-types",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": ""
+        },
+        "url": {
+          "raw": "http://localhost:3000/activity-types",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "activity-types"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
